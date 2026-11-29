@@ -70,12 +70,12 @@ a {
 }
 
 .nav-links a.active {
-  background-color: #4f46e5;
+  background-color: #443bf5;
   color: white;
 }
 
 .hero {
-  background: linear-gradient(135deg, #0f1b3d, #4f46e5, #7c3aed);
+  background: linear-gradient(135deg, #0f1b3d, #4d45e9, #7c3aed);
   color: white;
   text-align: center;
   padding: 100px 0;
@@ -83,7 +83,7 @@ a {
 
 .badge {
   display: inline-block;
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.233);
   padding: 6px 18px;
   border-radius: 20px;
   font-size: 14px;
