@@ -75,4 +75,4 @@ function checkGrade() {
     subject + ": " + score + "% — " + result.grade + " (" + result.remark + ")";
 
   resultBox.style.display = "block";
-};
+}
